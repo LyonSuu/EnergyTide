@@ -73,6 +73,10 @@ $$h\nu = E_2 - E_1$$
 - 你看到的是「光源光谱 × 物体反射光谱」
 - 光谱 ≠ 总能量，差距是无穷维 vs 1 维
 
+## 下一篇
+
+光谱拿到了，下一步是它怎么变成一个颜色——那一步是有损压缩，见 [`notes/color/spectrum-to-tristimulus.md`](../color/spectrum-to-tristimulus.md)。
+
 ## 出处与待核实
 
 **已核实**

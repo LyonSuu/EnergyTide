@@ -62,6 +62,10 @@
 - [光谱：能量在波长上怎么分配](notes/light/spectral-power-distribution.md)
 - [叠加：场可加，能量不可加](notes/light/superposition.md)
 
+**分支：颜色**
+
+- [从光谱到三刺激值：那条链断在哪](notes/color/spectrum-to-tristimulus.md)
+
 **分支：半色调**
 
 - [连续调与半色调](notes/halftone/continuous-tone-and-halftone.md)

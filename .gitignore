@@ -420,3 +420,5 @@ FodyWeavers.xsd
 # Python run artifacts (code/light/superposition)
 code/light/superposition/spectra-demo.png
 code/light/superposition/__pycache__/
+code/color/spectrum-to-xyz/chromaticity-demo.png
+code/color/spectrum-to-xyz/__pycache__/

@@ -16,4 +16,9 @@
 
 ## 已有笔记
 
-（暂无）
+- [连续调与半色调](continuous-tone-and-halftone.md)：为什么要半色调；网点覆盖率、网目线数、分辨率与灰阶级数的换算
+- [AM 网点与 FM 网点](am-and-fm-screening.md)：调幅/调频的区别、优缺点，以及与数字抖动的对应
+- [网点角度与莫尔条纹](screen-angles-and-moire.md)：四色网角、玫瑰纹、龟纹的成因
+- [网点扩大](dot-gain.md)：TVI 的定义、物理与光学成因、ISO 12647-2 参考值、补偿曲线
+- [数字半色调](digital-halftoning.md)：Bayer 有序抖动、Floyd–Steinberg 误差扩散，附实测覆盖率与对照图
+- [CMYK 里与半色调相关的处理：GCR 与 UCR](cmyk-gcr-ucr.md)：灰色成分、黑版生成、总墨量

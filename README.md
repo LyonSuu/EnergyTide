@@ -65,6 +65,7 @@
 **分支：颜色**
 
 - [从光谱到三刺激值：那条链断在哪](notes/color/spectrum-to-tristimulus.md)
+- [CIELAB 与色差：为什么要再变一次](notes/color/cielab-and-delta-e.md)
 
 **分支：半色调**
 

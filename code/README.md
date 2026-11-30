@@ -10,6 +10,7 @@
 | --- | --- |
 | [`light/superposition/`](light/superposition/) | 场可加、能量不可加；光谱无穷维 vs 总能量 1 维；同色异谱 |
 | [`color/spectrum-to-xyz/`](color/spectrum-to-xyz/) | 3×N 色匹配矩阵的秩与零空间；同色异谱的存在性；色度图 |
+| [`color/cielab-delta-e/`](color/cielab-delta-e/) | XYZ↔Lab 换算、xy 不均匀性、ΔE76/94/00（ΔE00 用 Sharma 2005 数据校验） |
 | [`halftone/digital-halftoning/`](halftone/digital-halftoning/) | Bayer 有序抖动与 Floyd–Steinberg 误差扩散，含覆盖率自检 |
 
 ## 每个示例要有

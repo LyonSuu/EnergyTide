@@ -9,6 +9,7 @@
 | 目录 | 验证什么 |
 | --- | --- |
 | [`light/superposition/`](light/superposition/) | 场可加、能量不可加；光谱无穷维 vs 总能量 1 维；同色异谱 |
+| [`halftone/digital-halftoning/`](halftone/digital-halftoning/) | Bayer 有序抖动与 Floyd–Steinberg 误差扩散，含覆盖率自检 |
 
 ## 每个示例要有
 

@@ -54,6 +54,23 @@
 
 细则见 [`notes/README.md`](notes/README.md)。
 
+## 已有笔记
+
+**根层：光**
+
+- [光：能量在波长上的分布](notes/light/light-as-energy-distribution.md)
+- [光谱：能量在波长上怎么分配](notes/light/spectral-power-distribution.md)
+- [叠加：场可加，能量不可加](notes/light/superposition.md)
+
+**分支：半色调**
+
+- [连续调与半色调](notes/halftone/continuous-tone-and-halftone.md)
+- [AM 网点与 FM 网点](notes/halftone/am-and-fm-screening.md)
+- [网点角度与莫尔条纹](notes/halftone/screen-angles-and-moire.md)
+- [网点扩大](notes/halftone/dot-gain.md)
+- [数字半色调](notes/halftone/digital-halftoning.md)
+- [CMYK 的 GCR 与 UCR](notes/halftone/cmyk-gcr-ucr.md)
+
 ## 代码
 
 每个示例一个目录，写清依赖、入口和运行方式，关键步骤注释对应笔记里的概念。

@@ -1,4 +1,4 @@
-# 数字半色调：有序抖动与误差扩散
+﻿# 数字半色调：有序抖动与误差扩散
 
 印刷里的半色调到了数字图像里，问题变成：给定一张 8 bit 灰度图，怎么只用黑/白两个值把它表现出来？这篇讲两种最常用的做法，并用仓库里的代码实测验证。
 
@@ -80,25 +80,25 @@ python dither.py dither in.png out.png --method fs               # 处理自己�
 
 下面三张图由 `dither.py demo` 生成，输入是 0→255 的水平渐变。
 
-![灰度渐变输入](../../assets/halftone/digital-halftoning-input.png)
+![灰度渐变输入](../assets/halftone/digital-halftoning-input.png)
 
 Bayer 8×8 有序抖动：
 
-![Bayer 8×8 有序抖动](../../assets/halftone/digital-halftoning-bayer8.png)
+![Bayer 8×8 有序抖动](../assets/halftone/digital-halftoning-bayer8.png)
 
 Floyd–Steinberg 误差扩散：
 
-![Floyd–Steinberg 误差扩散](../../assets/halftone/digital-halftoning-fs.png)
+![Floyd–Steinberg 误差扩散](../assets/halftone/digital-halftoning-fs.png)
 
 ### 放大看网点结构（25% 覆盖率，最近邻放大 2 倍）
 
 Bayer：规则的网点栅格，点间距固定，就像 AM 网点。
 
-![Bayer 网点结构](../../assets/halftone/digital-halftoning-zoom-bayer8.png)
+![Bayer 网点结构](../assets/halftone/digital-halftoning-zoom-bayer8.png)
 
 Floyd–Steinberg：点分布随机，但能清楚看到斜向的条状纹理——这就是上面说的方向性伪影。
 
-![Floyd–Steinberg 网点结构](../../assets/halftone/digital-halftoning-zoom-fs.png)
+![Floyd–Steinberg 网点结构](../assets/halftone/digital-halftoning-zoom-fs.png)
 
 ## 四、其它做法（了解即可）
 

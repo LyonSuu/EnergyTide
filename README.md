@@ -70,6 +70,7 @@
 - [CIELAB 与色差：为什么要再变一次](notes/color/cielab-and-delta-e.md)
 - [sRGB：传递函数与 8 位量化的代价](notes/color/srgb-and-quantization.md)
 - [色彩管理：白点适配与 ICC 的基本逻辑](notes/color/color-management.md)
+- [CMYK 的色彩计算：为什么不能像 RGB 那样算](notes/color/cmyk-color-computation.md)
 
 **分支：半色调**
 

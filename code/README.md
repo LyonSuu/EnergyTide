@@ -13,6 +13,7 @@
 | [`color/cielab-delta-e/`](color/cielab-delta-e/) | XYZ↔Lab 换算、xy 不均匀性、ΔE76/94/00（ΔE00 用 Sharma 2005 数据校验） |
 | [`color/srgb-quantization/`](color/srgb-quantization/) | 精确 sRGB 传递函数 vs gamma 2.2、8 位量化步长、色域三角形判定 |
 | [`color/white-point-adaptation/`](color/white-point-adaptation/) | Bradford 与 XYZ Scaling 的 D65→D50 色适应对比 |
+| [`color/cmyk-neugebauer/`](color/cmyk-neugebauer/) | Demichel 权重、CMYK→Lab 雅可比零空间、GCR 的数学根源（油墨光谱为示意数据） |
 | [`halftone/digital-halftoning/`](halftone/digital-halftoning/) | Bayer 有序抖动与 Floyd–Steinberg 误差扩散，含覆盖率自检 |
 
 ## 每个示例要有

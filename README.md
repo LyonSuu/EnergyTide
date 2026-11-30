@@ -64,8 +64,12 @@
 
 **分支：颜色**
 
+按顺序：光谱 → 三刺激值 → Lab/色差 → sRGB → 色彩管理
+
 - [从光谱到三刺激值：那条链断在哪](notes/color/spectrum-to-tristimulus.md)
 - [CIELAB 与色差：为什么要再变一次](notes/color/cielab-and-delta-e.md)
+- [sRGB：传递函数与 8 位量化的代价](notes/color/srgb-and-quantization.md)
+- [色彩管理：白点适配与 ICC 的基本逻辑](notes/color/color-management.md)
 
 **分支：半色调**
 

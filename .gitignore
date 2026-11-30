@@ -416,3 +416,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Python run artifacts (code/light/superposition)
+code/light/superposition/spectra-demo.png
+code/light/superposition/__pycache__/
